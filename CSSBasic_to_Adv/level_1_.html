@@ -6,17 +6,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        *{
-            margin:0;
-            padding:0;
+        * {
+            margin: 0;
+            padding: 0;
         }
-        .man{
-            background-color: black;
-            width:400px;
-            height: 400px;
-            border-radius:50%;
-            
 
+        #man {
+            background-color: black;
+            width: 125px;
+            height: 125px;
+            border-radius: 50%;
+            margin-top: 20px;
+            margin-bottom: 20px;
+
+
+
+        }
+
+        h3,
+        p{
+            text-align: center;
+            margin:5px;
+            font-family: Arial, Helvetica, sans-serif;
+
+
+        }
+
+        #main {
+            background-color: aliceblue;
+            width: 400px;
+            height: 500px;
+            margin: 120px;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+
+
+
+        }
+        .buttons{
+            display:flex;
+            justify-content:center;
+            gap:10px;
+            margin-top:10px;
+        }
+
+        button {
+ 
+            padding:8px 20px;
+            cursor:pointer;
         }
     </style>
 </head>
@@ -27,11 +67,13 @@
 
         <h3>Surya Prakash Singh</h3>
         <p>Loction: City: Country</p>
+        <div class="buttons">
         <button style="background-color: rgb(104, 104, 251); color: rgb(235, 244, 244);">
             Follow
         </button>
 
-        <button >Message</button>
+        <button>Message</button>
+        </div>
 
     </div>
 
