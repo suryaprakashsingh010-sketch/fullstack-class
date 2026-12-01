@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Clock</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #212121;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+            width: 100%;
+            background-color: #f5f5f5;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            border: 1px solid black;
+            padding: 10px 30px;
+            border-radius: 5px;
+            background-color: white;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            background-color: lightgrey;
+        }
+
+        .center {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 80vh;
+        }
+
+        #banner {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        #clock {
+            background-color: orange;
+            padding: 20px 40px;
+            border-radius: 15px;
+            font-size: 30px;
+            color: black;
+            min-width: 100px;
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <a href="/" aria-current="page">Home</a>
+
+        <a target="_blank"
+           href="https://www.youtube.com/@chaiaurcode">
+            Youtube channel
+        </a>
+
+    </nav>
+
+    <div class="center">
+
+        <div id="banner">
+            <span>Your local time</span>
+        </div>
+
+        <div id="clock"></div>
+
+    </div>
+
+    <script>
+
+        // Write your JavaScript code here
+
+    </script>
+
+</body>
+
+</html>
